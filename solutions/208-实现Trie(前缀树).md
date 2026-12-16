@@ -15,7 +15,7 @@
 
 **示例：**
 
-```
+```text
 输入
 ["Trie", "insert", "search", "search", "startsWith", "insert", "search"]
 [[], ["apple"], ["apple"], ["app"], ["app"], ["app"], ["app"]]
