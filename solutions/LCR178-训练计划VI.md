@@ -1,6 +1,6 @@
 # LCR178-训练计划 VI
 
-[原题](https://leetcode.cn/problems/shu-zu-zhong-shu-zi-chu-xian-de-ci-shu-ii-lcof/)
+[原题](https://leetcode.cn/problems/shu-zu-zhong-shu-zi-chu-xian-de-ci-shu-ii-lcof/) · 中等（Medium）
 
 ## 题目
 

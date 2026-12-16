@@ -1,6 +1,6 @@
 # 208-实现 Trie (前缀树)
 
-[原题](https://leetcode.cn/problems/implement-trie-prefix-tree/)
+[原题](https://leetcode.cn/problems/implement-trie-prefix-tree/) · 中等（Medium）
 
 ## 题目
 

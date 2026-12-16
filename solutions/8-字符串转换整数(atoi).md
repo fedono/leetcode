@@ -1,6 +1,6 @@
 # 8-字符串转换整数 (atoi)
 
-[原题](https://leetcode.cn/problems/string-to-integer-atoi/)
+[原题](https://leetcode.cn/problems/string-to-integer-atoi/) · 中等（Medium）
 
 ## 题目
 
